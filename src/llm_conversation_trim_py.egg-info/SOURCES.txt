@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/llm_conversation_trim/__init__.py
+src/llm_conversation_trim_py.egg-info/PKG-INFO
+src/llm_conversation_trim_py.egg-info/SOURCES.txt
+src/llm_conversation_trim_py.egg-info/dependency_links.txt
+src/llm_conversation_trim_py.egg-info/top_level.txt
+tests/test_trim.py

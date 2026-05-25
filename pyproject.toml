@@ -1,14 +1,21 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-conversation-trim-py"
-description = "Smart conversation window management that preserves tool use/result pairs"
 version = "0.1.0"
+description = "Trim LLM conversation history to fit token/character budgets"
 readme = "README.md"
-requires-python = ">=3.9"
 license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["llm", "conversation", "trim", "context", "token-budget"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
