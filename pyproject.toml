@@ -17,5 +17,13 @@ classifiers = [
     "Topic :: Software Development :: Libraries",
 ]
 
+[project.urls]
+Homepage = "https://github.com/MukundaKatta/llm-conversation-trim-py"
+Repository = "https://github.com/MukundaKatta/llm-conversation-trim-py"
+Issues = "https://github.com/MukundaKatta/llm-conversation-trim-py/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+llm_conversation_trim = ["py.typed"]
